@@ -19,7 +19,8 @@
     ...
 
 #### 安裝 python-flickr-api
-   
+必須先安裝 python_oauth 才能安裝 python-flickr-api
+
     $ git clone https://github.com/EelaiWind/python-flickr-api.git
     $ cd python-flickr-api/
     $ sudo python2 setup.py install
@@ -50,6 +51,8 @@
     **Person(id='138506275@N05', username='nthuphoto60')** #如果看到這一行就表示 Flickr 授權成功
     Testing Facebook API...
     **攝影競賽 (id = 1528712347441804)** #如果看到這一行就表示 Facebook 授權成功
+
+testAuthorization.py 執行完成之後會產生一個 **oauth_verifier.txt**
 
 #### 授權檔案放置位置
 1. authorization_token.py 放到 `NTHUFC/photos/` 目錄下
