@@ -36,7 +36,7 @@
     __flickr_api_key = 'XXXXX' #Flickr API KEY
     __flickr_api_secret = 'XXXXX' #Flickr API SECRET
 
-執行 testAuthorization.py
+執行 testAuthorization.py ([source](https://github.com/EelaiWind/NTHUFC/blob/master/testAuthorization.py))
 
     $ python2 testAuthorization.py
     Testing Flickr API ...
