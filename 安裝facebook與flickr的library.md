@@ -28,3 +28,27 @@
     flickr-api (0.5)
     ...
 
+#### 測試Flickr API
+
+建立一個 authorization_token.py 包含以下內容:
+
+    __facebook_page_token = 'XXXXX' #facebook access token
+    __flickr_api_key = 'XXXXX' #Flickr API KEY
+    __flickr_api_secret = 'XXXXX' #Flickr API SECRET
+
+執行 testFlickr.py (`python2 testFlickr.py`)
+
+    $ python2 testFlickr.py
+    https://www.flickr.com/services/oauth/authorize?....  #會出現一段網址，請用瀏覽器開啟
+
+![授權頁面](https://c1.staticflickr.com/1/664/23500460849_f61d0897a6_o.jpg)  
+按下授權之後會跳轉到另外一個XML頁面，請把 oauth_verifier 欄位的數字複製下來並貼回 termimal中  
+![XML頁面](https://c1.staticflickr.com/1/751/23842295216_cd2a4067d6_o.jpg)  
+
+    verifier code = XXXXX
+    Person(id='138506275@N05', username='nthuphoto60') #如果看到這一行就表示成功了
+    Authorize Flickr sucessfully!  
+
+#### 授權檔案放置位置
+1. authorization_token.py 放到 `NTHUFC/photos/` 目錄下
+2. oauth_verifier.txt 放到 `NTHUFC/` 目錄下
