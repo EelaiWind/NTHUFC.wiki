@@ -28,7 +28,7 @@
     flickr-api (0.5)
     ...
 
-#### 測試Flickr API
+#### 測試Flickr 跟 Fcebook API
 
 建立一個 authorization_token.py 包含以下內容:
 
@@ -36,9 +36,10 @@
     __flickr_api_key = 'XXXXX' #Flickr API KEY
     __flickr_api_secret = 'XXXXX' #Flickr API SECRET
 
-執行 testFlickr.py (`python2 testFlickr.py`)
+執行 testAuthorization.py
 
-    $ python2 testFlickr.py
+    $ python2 testAuthorization.py
+    Testing Flickr API ...
     https://www.flickr.com/services/oauth/authorize?....  #會出現一段網址，請用瀏覽器開啟
 
 ![授權頁面](https://c1.staticflickr.com/1/664/23500460849_f61d0897a6_o.jpg)  
@@ -46,8 +47,9 @@
 ![XML頁面](https://c1.staticflickr.com/1/751/23842295216_cd2a4067d6_o.jpg)  
 
     verifier code = XXXXX #把 oauth_verifier 欄位的內容貼上來
-    Person(id='138506275@N05', username='nthuphoto60') #如果看到這一行就表示成功了
-    Authorize Flickr sucessfully!  
+    **Person(id='138506275@N05', username='nthuphoto60')** #如果看到這一行就表示 Flickr 授權成功了
+    Testing Facebook API...
+    **攝影競賽 (id = 1528712347441804)** #如果看到這一行就表示 Facebook 授權成功了
 
 #### 授權檔案放置位置
 1. authorization_token.py 放到 `NTHUFC/photos/` 目錄下
