@@ -42,13 +42,17 @@
     https://www.flickr.com/services/oauth/authorize?....  #會出現一段網址，請用瀏覽器開啟
 
 ![授權頁面](https://c1.staticflickr.com/1/664/23500460849_f61d0897a6_o.jpg)  
-按下授權之後會跳轉到另外一個XML頁面，請把 oauth_verifier 欄位的數字複製下來並貼回 termimal中  
+按下授權之後會跳轉到另外一個XML頁面，請把 oauth_verifier 欄位的內容複製下來並貼回 termimal中  
 ![XML頁面](https://c1.staticflickr.com/1/751/23842295216_cd2a4067d6_o.jpg)  
 
-    verifier code = XXXXX
+    verifier code = XXXXX #把 oauth_verifier 欄位的內容貼上來
     Person(id='138506275@N05', username='nthuphoto60') #如果看到這一行就表示成功了
     Authorize Flickr sucessfully!  
 
 #### 授權檔案放置位置
 1. authorization_token.py 放到 `NTHUFC/photos/` 目錄下
 2. oauth_verifier.txt 放到 `NTHUFC/` 目錄下
+
+### API 使用教學
+1. [Flickr API](https://github.com/alexis-mignon/python-flickr-api/wiki/Tutorial)
+2. [Facebook API](https://github.com/EelaiWind/facebook-sdk/blob/master/docs/api.rst)
