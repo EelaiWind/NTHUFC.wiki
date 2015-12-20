@@ -47,9 +47,9 @@
 ![XML頁面](https://c1.staticflickr.com/1/751/23842295216_cd2a4067d6_o.jpg)  
 
     verifier code = XXXXX #把 oauth_verifier 欄位的內容貼上來
-    **Person(id='138506275@N05', username='nthuphoto60')** #如果看到這一行就表示 Flickr 授權成功了
+    **Person(id='138506275@N05', username='nthuphoto60')** #如果看到這一行就表示 Flickr 授權成功
     Testing Facebook API...
-    **攝影競賽 (id = 1528712347441804)** #如果看到這一行就表示 Facebook 授權成功了
+    **攝影競賽 (id = 1528712347441804)** #如果看到這一行就表示 Facebook 授權成功
 
 #### 授權檔案放置位置
 1. authorization_token.py 放到 `NTHUFC/photos/` 目錄下
