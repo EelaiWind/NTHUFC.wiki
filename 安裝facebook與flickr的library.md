@@ -31,7 +31,7 @@
 
 #### 測試Flickr 跟 Fcebook API
 
-建立一個 authorization_token.py 包含以下內容:
+建立一個 authorization_token.py 包含以下內容: ([Facebook access token 與 Flickr API KEY 取得教學](https://github.com/EelaiWind/NTHUFC/wiki/Facebook-access-token-%E8%88%87-Flickr-API-KEY-%E5%8F%96%E5%BE%97%E6%95%99%E5%AD%B8))
 
     __facebook_page_token = 'XXXXX' #facebook access token
     __flickr_api_key = 'XXXXX' #Flickr API KEY
